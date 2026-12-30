@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-hall",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 5310 --bind 127.0.0.1",
+    "build": "esbuild src/hall.js --bundle --minify --format=iife --loader:.jpg=dataurl --outfile=hall.js",
+    "watch": "esbuild src/hall.js --bundle --format=iife --loader:.jpg=dataurl --outfile=hall.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.170.0"
+  }
+}

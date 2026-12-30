@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>鄧杰修 Jay Teng</title>
+<meta name="description" content="鄧杰修（Jay Teng），臺大生機所碩士生，研究機器學習與電腦視覺。走進展廳，看六件公開作品。">
+<meta property="og:title" content="鄧杰修 Jay Teng">
+<meta property="og:description" content="走進展廳，看六件公開作品：木材辨識、影像去噪、AI 基金經理人、區塊鏈賽局、慢信、3D 合唱團。">
+<meta property="og:image" content="https://toolmenj.github.io/profile/img/cover.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 30V16a11 11 0 0 1 22 0v14z' fill='%231f6b4c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-at="lobby">
+<canvas id="cv"></canvas>
+<div id="pins"></div>
+
+<header id="lobby">
+  <h1><span data-t="name">鄧杰修</span> <small data-t="sub">Jay Teng</small></h1>
+  <p data-t="intro">臺大生機所碩士生，研究機器學習與電腦視覺，主題是作物影像辨識。這裡展出我公開的六件作品。</p>
+  <button id="enter" data-t="enter">開始參觀</button>
+  <p id="nogl" data-t="nogl"></p>
+</header>
+
+<section id="card">
+  <button id="fold" class="glass" aria-expanded="true" aria-controls="body"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+  <div id="body" class="glass">
+    <button id="pic" data-l="zoom"><img alt="" src="img/manxin-home.jpg"></button>
+    <div id="txt">
+      <p id="cap"></p>
+      <h2 id="ti"></h2>
+      <p id="by"></p>
+      <h3 id="ph" hidden></h3>
+      <p id="desc" aria-live="polite"></p>
+      <div id="meta"></div>
+      <div id="acts"><a id="live" target="_blank" rel="noopener" hidden></a><a id="code" target="_blank" rel="noopener" data-t="code">看原始碼</a><button id="next">下一件</button></div>
+    </div>
+  </div>
+</section>
+<div id="row" class="glass"></div>
+<p id="hint" class="glass" data-t="hint">拖曳可以轉動展品，白點有說明</p>
+
+<section class="pop glass" id="p-works"><header><h2 data-t="works">作品</h2><button class="x" data-l="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header><div id="grid"></div></section>
+
+<section class="pop glass" id="p-papers"><header><h2 data-t="papers">論文</h2><button class="x" data-l="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+  <article><h3>Foundation Model-Based Anomalies Removal Approach Toward Crop Identification</h3><p><b>Chieh-Hsiu Teng</b>, Yan-Fu Kuo</p><p>CIGR 2026</p></article>
+  <article><h3><a href="docs/2026-sat-crop-identification.pdf" target="_blank" rel="noopener">Automatic Crop Identification and Growth Stage Determination of Staple Crops Using Farmland Images and Anomaly Detection Strategy</a></h3><p>Jonas Tsai, Cheng-Ying Lin, Zheng-Lin Lin, <b>Chieh-Hsiu Teng</b>, Yu-Chang Tsai, Li-Yu Liu, Yan-Fu Kuo</p><p>Smart Agricultural Technology, Vol. 13, 2026 · PDF 19.7 MB</p></article>
+  <article><h3><a href="docs/2025-acpa-wood-identification.pdf" target="_blank" rel="noopener">Lauraceae Timber Identification Using Vision Transformer</a></h3><p><b>Chieh-Hsiu Teng</b>, Chin-Mei Lee, Yan-Fu Kuo</p><p>ACPA 2025 · PDF 0.3 MB</p></article>
+</section>
+
+<section class="pop glass" id="p-about"><header><h2 data-t="about">關於我</h2><button class="x" data-l="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+  <div class="zh">
+    <p>我在臺大機器學習與電腦視覺實驗室做研究，也擔任農業部作物辨識計畫的研究助理，把 AI 用在農業和林業影像上。研究之外，我喜歡把想法做成能用的東西，像是網頁 App 和 3D 互動網頁。</p>
+    <h3>經歷</h3>
+    <dl><dt>2026.7 – 至今</dt><dd>臺灣大學生物機電工程學系　碩士班</dd><dt>2025.7 – 至今</dt><dd>農業部　研究助理</dd><dt>2024.7 – 至今</dt><dd>臺大機器學習與電腦視覺實驗室　研究助理</dd><dt>2025.6 – 2025.9</dt><dd>臺大生機系　助教（資料科學、暑期課程）</dd><dt>2022.9 – 2026.7</dt><dd>臺灣大學生物機電工程學系　學士</dd></dl>
+    <h3>獎項</h3>
+    <dl><dt>2025.5</dt><dd>J.C. Wang Foundation Merit Scholarship</dd><dt>2025.5</dt><dd>College of Agriculture Altruism Awards</dd><dt>2025.4</dt><dd>NTU BiME Most Improved Award</dd></dl>
+    <h3>課外活動</h3>
+    <p>生機系畢業典禮、杜鵑花節與新生營總召；臺大流行音樂社活動長、社課講師。</p>
+    <h3>常用工具</h3>
+    <p>Python、PyTorch、C++、TypeScript、React、three.js、FastAPI、Arduino、Raspberry Pi</p>
+  </div>
+  <div class="en">
+    <p>I do research at NTU’s Machine Learning &amp; Computer Vision Lab and work as a research assistant on a Ministry of Agriculture crop identification project, applying AI to farm and forest images. Outside research I like turning ideas into things people can use, such as web apps and interactive 3D pages.</p>
+    <h3>Experience</h3>
+    <dl><dt>2026.7 – now</dt><dd>M.S., Biomechatronics Engineering, National Taiwan University</dd><dt>2025.7 – now</dt><dd>Research assistant, Ministry of Agriculture</dd><dt>2024.7 – now</dt><dd>Research assistant, Machine Learning &amp; Computer Vision Lab, NTU</dd><dt>2025.6 – 2025.9</dt><dd>Teaching assistant, NTU BiME (Data Science and a summer course)</dd><dt>2022.9 – 2026.7</dt><dd>B.S., Biomechatronics Engineering, National Taiwan University</dd></dl>
+    <h3>Awards</h3>
+    <dl><dt>2025.5</dt><dd>J.C. Wang Foundation Merit Scholarship</dd><dt>2025.5</dt><dd>College of Agriculture Altruism Awards</dd><dt>2025.4</dt><dd>NTU BiME Most Improved Award</dd></dl>
+    <h3>Activities</h3>
+    <p>Lead organizer of the department’s graduation ceremony, Azalea Festival booth and freshman camp. Events lead and instructor at the NTU Pop Music Club.</p>
+    <h3>Tools</h3>
+    <p>Python, PyTorch, C++, TypeScript, React, three.js, FastAPI, Arduino, Raspberry Pi</p>
+  </div>
+</section>
+
+<section class="pop glass" id="p-contact"><header><h2 data-t="contact">聯絡</h2><button class="x" data-l="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+  <ul><li><a href="mailto:jayteng0903796177@gmail.com"><b>Email</b><span>jayteng0903796177@gmail.com</span></a></li><li><a href="https://github.com/toolmenj" target="_blank" rel="noopener"><b>GitHub</b><span>toolmenj</span></a></li><li><a href="https://www.linkedin.com/in/%E6%9D%B0%E4%BF%AE-%E9%84%A7-8441653b3/" target="_blank" rel="noopener"><b>LinkedIn</b><span>杰修 鄧</span></a></li></ul>
+</section>
+
+<nav id="dock" class="glass">
+  <button id="b-home" data-l="home"><svg viewBox="0 0 24 24"><path d="M5 20v-8a7 7 0 0 1 14 0v8z"/></svg></button>
+  <button data-p="works" data-t="works">作品</button><button data-p="papers" data-t="papers">論文</button><button data-p="about" data-t="about">關於我</button><button data-p="contact" data-t="contact">聯絡</button>
+  <i></i><button id="b-lang" data-t="lang" data-l="langLabel">EN</button>
+</nav>
+<dialog id="big"><img alt=""></dialog>
+<noscript><p>這個展廳需要 JavaScript。作品都在 <a href="https://github.com/toolmenj">github.com/toolmenj</a>。</p></noscript>
+<script src="hall.js"></script>
+</body>
+</html>

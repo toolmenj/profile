@@ -1,0 +1,1 @@
+export{u as setFetch}from"./client-xidkuoDT.js";

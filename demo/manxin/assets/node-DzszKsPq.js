@@ -1,0 +1,1 @@
+var e=e=>()=>{throw Error(`展示版沒有 `+e)},t=e(`mkdir`),n=e(`readFile`),r=e(`writeFile`),i=()=>!1,a=()=>[],o=()=>0,s=e=>e,c=(...e)=>e.join(`/`),l=c,u=e=>e.split(`/`).pop(),d=e=>e,f={info(){},warn(){},error(){}},p=Object.assign(()=>f,{resolve:c,join:l,basename:u,dirname:d});export{o as a,p as c,c as d,r as f,s as i,n as l,d as n,l as o,i as r,t as s,u as t,a as u};

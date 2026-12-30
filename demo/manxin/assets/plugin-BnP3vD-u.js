@@ -1,0 +1,1 @@
+var e=Object.assign(async()=>{},{global:!0});export{e as t};

@@ -1,0 +1,1 @@
+export{n as PGlite}from"./dist-C0-iaGgq.js";
